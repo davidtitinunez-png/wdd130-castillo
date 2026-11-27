@@ -1,13 +1,347 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Castillo's Website</title>
+    <title>Business & Lifestyle Hub | Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F8FAFC;
+            color: #1E293B;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1E293B;
+            color: #FFFFFF;
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .logo-icon {
+            background-color: #2563EB;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #93C5FD;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1E293B, #2563EB);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            max-width: 850px;
+            margin: 0 auto 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 19px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            background-color: #FFFFFF;
+            color: #2563EB;
+            padding: 13px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero-button:hover {
+            background-color: #E2E8F0;
+        }
+
+        .services {
+            max-width: 1200px;
+            margin: auto;
+            padding: 65px 25px;
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .section-intro {
+            text-align: center;
+            color: #64748B;
+            margin-bottom: 35px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card h3 {
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #475569;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+
+        .card a {
+            display: block;
+            background-color: #2563EB;
+            color: #FFFFFF;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            background-color: #1D4ED8;
+        }
+
+        .about {
+            background-color: #E2E8F0;
+            text-align: center;
+            padding: 55px 25px;
+        }
+
+        .about h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        footer {
+            background-color: #1E293B;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 800px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .card-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 70px 20px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Castillo's Website</h1>
-    <p>Welcome to my website!</p>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">BL</span>
+            Business & Lifestyle Hub
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="jobs.html">Job Board</a>
+            <a href="accounting.html">Accounting</a>
+            <a href="sportswear.html">Sportswear</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Empowering Your Financial, Professional, and Active Growth</h1>
+
+            <p>
+                The ultimate trusted hub designed to help growing
+                businesses and modern professionals thrive.
+            </p>
+
+            <a href="#services" class="hero-button">
+                Explore Our Services
+            </a>
+        </section>
+
+        <section class="services" id="services">
+
+            <h2>Our Core Services</h2>
+
+            <p class="section-intro">
+                Everything you need to grow professionally,
+                financially, and personally.
+            </p>
+
+            <div class="card-container">
+
+                <article class="card">
+                    <img src="images/jobs.jpg"
+                         alt="Business professionals working together">
+
+                    <div class="card-content">
+                        <h3>Job Board</h3>
+
+                        <p>
+                            Connect talented professionals with top
+                            companies and explore verified career
+                            opportunities.
+                        </p>
+
+                        <a href="jobs.html">Explore Jobs</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/accounting.jpg"
+                         alt="Accounting and financial documents">
+
+                    <div class="card-content">
+                        <h3>Accounting Services</h3>
+
+                        <p>
+                            Simplify taxes, bookkeeping, and financial
+                            planning with expert guidance for businesses
+                            and freelancers.
+                        </p>
+
+                        <a href="accounting.html">View Services</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/sportswear.jpg"
+                         alt="Athletic clothing and workout equipment">
+
+                    <div class="card-content">
+                        <h3>Sportswear Boutique</h3>
+
+                        <p>
+                            Stay active and comfortable with
+                            high-performance athletic wear designed
+                            for busy professionals.
+                        </p>
+
+                        <a href="sportswear.html">Explore Sportswear</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="about">
+            <h2>Why Choose Business & Lifestyle Hub?</h2>
+
+            <p>
+                We believe success comes from balancing professional
+                growth, financial stability, and a healthy lifestyle.
+                Our platform brings these opportunities together in
+                one convenient place, helping individuals and
+                businesses reach their goals.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Business & Lifestyle Hub</p>
+        <p>Jhon Castillo | WDD 130</p>
+    </footer>
+
 </body>
+
 </html>
