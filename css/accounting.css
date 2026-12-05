@@ -1,0 +1,31 @@
+.interest_button{
+    margin: 0 auto;
+    width: 60%;
+}
+
+.interest-section{
+    text-align: center;
+    margin-top: 0px;
+    
+}
+
+.interest-section h2{
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+ .card-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+.services h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.services h3{
+    text-align: center;
+}
